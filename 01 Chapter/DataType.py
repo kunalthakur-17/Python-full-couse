@@ -33,3 +33,5 @@ print(type(student))
 # None
 result = None
 print(type(result))
+
+
