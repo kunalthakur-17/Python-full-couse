@@ -11,12 +11,50 @@
 
 
 
-name = "Kunal Thakur"
+# name = "Kunal Thakur"
 
 # print(name.lower()) #kunal thakur
 
-print(name.upper()) #KUNAL THAKUR
+# print(name.upper()) #KUNAL THAKUR
 
-wifeName = "    AArti Choudhary    "
-print(wifeName.strip()) #AArti Choudhary
-print(wifeName.replace("AArti", "Arti"))
+# wifeName = "    AArti Choudhary    "
+# print(wifeName.strip()) #AArti Choudhary
+# print(wifeName.replace("AArti", "Arti"))
+
+
+# name = "Kunal Thakur"
+
+# print(name)
+# print(len(name))
+
+# firstName = "Kunal"
+# lastName = "Thakur"
+
+# concatenation 
+# conscateStr = firstName + " " + lastName
+# print(firstName)
+# print(lastName)
+# print(conscateStr)
+# print(id(firstName))
+# print(id(lastName))
+# print(id(conscateStr))
+
+
+# indexing   and slicing
+
+
+# name = "Kunal Thakur"
+# print(name[1])   # u
+# print(name[-1])  # r
+# print(name[:])  # Kunal Thakur
+# print(name[-3:-1])  # ku
+# print(name[::-1])  # rukahT lanuK
+
+# Common string methods and operations
+
+
+name = "Kunal Thakur"
+print(name.upper())   # KUNAL THAKUR 
+print(name.lower())   # kunal thakur
+print(name.split())   # ['Kunal', 'Thakur']
+print(name.replace("r", "R"))   # Kunal ThakuR
